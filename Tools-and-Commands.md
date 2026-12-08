@@ -75,5 +75,5 @@
 | Name | Purpose | Syntax / Example | OS | Documentation |
 |---|---|---|---|---|
 | `whois` | Look up who registered a domain or IP range: registrar, creation/expiry dates, name servers, sometimes contact details (often hidden for privacy/GDPR) | `whois example.com` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/whois.1.html) |
-| `dig` | Query DNS records: `A` (IPv4), `MX` (mail), `NS` (name servers), `TXT` (e.g. SPF, verification tokens). `+short` gives just the answer, `-x` does a reverse lookup | `dig example.com MX +short`, `dig -x 8.8.8.8` | Linux / macOS | [man page](https://linux.die.net/man/1/dig) |
+| `dig` | Query DNS records: `A` (IPv4), `MX` (mail), `NS` (name servers), `TXT` (e.g. SPF, verification tokens). `+short` gives just the answer, `-x` does a reverse lookup | `dig example.com MX +short`, `dig -x 8.8.8.8` | Linux / macOS | [BIND docs](https://bind9.readthedocs.io/en/latest/manpages.html#dig-dns-lookup-utility) |
 | crt.sh | Search Certificate Transparency logs for every TLS certificate issued for a domain. Reveals subdomains (e.g. `dev.`, `vpn.`) without ever touching the target, so it's passive recon | Search `%.example.com` on the site | Web | [crt.sh](https://crt.sh/) |
