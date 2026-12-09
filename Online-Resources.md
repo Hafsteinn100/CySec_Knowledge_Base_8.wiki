@@ -7,7 +7,7 @@
 | FIRST CVSS calculator | https://www.first.org/cvss/calculator/3.1 | Work out a CVSS score from its metrics | Score a vulnerability yourself and see what drives the number | vulnerabilities, CVSS |
 | CISA Known Exploited Vulnerabilities | https://www.cisa.gov/known-exploited-vulnerabilities-catalog | CVEs confirmed to be exploited in the wild | Decide what to patch first (Lab 1) | vulnerabilities, patching |
 | Exploit-DB | https://www.exploit-db.com/ | Archive of public exploits, searchable by CVE or software | Check whether an outdated service has a public exploit | exploits |
-| GTFOBins | https://gtfobins.github.io/ | How normal Unix programs can be abused for a shell or file access | Check sudo rights and SUID programs for a way to root (Lab 4) | linux, privesc |
+| GTFOBins | https://gtfobins.github.io/ | How normal Unix programs can be abused for a shell or file access | Check sudo rights and SUID programs for a way to root (Lab 5) | linux, privesc |
 | explainshell | https://explainshell.com/ | Explains each part of a shell command | Understand an unfamiliar command before running it (Lab 3) | linux, shell |
 | OWASP Top 10 | https://owasp.org/Top10/ | The ten most critical web application security risks | Name the category of each web vulnerability you exploit (Lab 8) | web |
 | OWASP Cheat Sheet Series | https://cheatsheetseries.owasp.org/ | Short guides on how to prevent specific attacks | Find the proper fix for the XSS and SQL injection you exploited (Lab 8) | web, defense |
