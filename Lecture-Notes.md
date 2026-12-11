@@ -15,4 +15,4 @@
 | 11 | [Principles of Defense](L11-Principles-of-Defense) | |
 | 12 | [Threat Modelling](L12-Threat-Modelling) | |
 | 13 | [AI Agents](L13-AI-Agents) | |
-| 14 | [Guest Lecture (Thu 10 Dec)](L14-Guest-Lecture) | |
+| 14 | [Phishing](L14-Phishing) | |

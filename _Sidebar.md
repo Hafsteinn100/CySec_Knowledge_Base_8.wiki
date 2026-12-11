@@ -14,7 +14,7 @@
 - [[Principles of Defense|L11-Principles-of-Defense]]
 - [[Threat Modelling|L12-Threat-Modelling]]
 - [[AI Agents|L13-AI-Agents]]
-- [[Guest Lecture (Thu 10 Dec)|L14-Guest-Lecture]]
+- [[Phishing|L14-Phishing]]
 
 **Reference**
 - [[Glossary]]
