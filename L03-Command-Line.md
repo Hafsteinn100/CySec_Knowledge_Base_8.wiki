@@ -19,3 +19,9 @@ default on most Linux
 - **Zsh:** the same language with more to configure; the
 default on macOS 
 
+####The Windows family: same idea, different pipe####
+- **PowerShell:** the administration shell; its pipe
+carries .NET objects, not text
+- **CMD:** legacy and unmaintained, not deprecated
+- **WSL:** Bash / Zsh run in a Linux system inside
+Windows
