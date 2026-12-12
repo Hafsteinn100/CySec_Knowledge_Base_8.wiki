@@ -27,17 +27,18 @@ carries .NET objects, not text
 Windows
 
 ## Useful Navigation Comands:
-| **Action** | **Command (Bash/Zsh)** |
-|---|---|
-| Print Directory | `pwd` |
-| List Files | `ls` |
-| List Hidden Files | `ls -a` |
-| Change Dir | `cd` |
-| Create File | `touch file` |
-| Copy | `cp` |
-| Move/Rename | `mv` |
-| Delete | `rm` |
-| Force Delete | `rm -rf` |
-| Show the manual | `man <command>` |
-| History | `history` |
-| Reverse search in history | `CTRL+R` | 
+| **Navigation & file manipulation** | **Reading & searching** |
+| Action | Bash / Zsh | Action | Bash / Zsh |
+|---|---|---|---|
+| Print Directory | `pwd` | Read content | `cat` |
+| List Files | `ls` | Pager | `less` |
+| List Hidden Files | `ls -a` | First N lines | `head -n 10` |
+| Change Dir | `cd` | Last N lines | `tail -n 10` |
+| Create File | `touch file` | Live Log | `tail -f` |
+| Copy | `cp` | Search Text | `grep "txt"` |
+| Move/Rename | `mv` | Find File by Name | `find . -name "X"` |
+| Delete | `rm` | Find File by Content | `grep -R "txt"` |
+| Force Delete | `rm -rf` | | |
+| Show the manual | `man <command>` | | |
+| History | `history` | | |
+| Reverse search in history | `CTRL+R` | | |
