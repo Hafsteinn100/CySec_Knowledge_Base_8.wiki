@@ -58,3 +58,10 @@ Windows
 ## Pipes (very important):
 Pipes glue commands together in the Command line with a vertical bar symbol: "|". 
 They run from left to right with stdout of left one becoming the stdin of the command to the right.
+
+### Pipeline example: 
+- **ls -l** list all files.
+- **sort -nk5** sort by Size column.
+- **tail -n3** take last 3.
+
+`ls -l | sort -nk5 | tail -n3`
