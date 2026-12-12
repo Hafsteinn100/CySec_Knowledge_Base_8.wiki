@@ -12,4 +12,10 @@ over SSH, and all that is left when a GUI will not start.
 
 ### The CLI (Command Line Interface / Command line) is also stable, as the commands are mostly the same across macOS and Linux for example.
 
+## Different CLI Ecosystems
+#### The Unix family:
+**Bash:** POSIX sh plus extras (arrays, [[ ]]); the
+default on most Linux
+**Zsh:** the same language with more to configure; the
+default on macOS 
 
