@@ -14,8 +14,8 @@ over SSH, and all that is left when a GUI will not start.
 
 ## Different CLI Ecosystems
 #### The Unix family:
-**Bash:** POSIX sh plus extras (arrays, [[ ]]); the
+- **Bash:** POSIX sh plus extras (arrays, [[ ]]); the
 default on most Linux
-**Zsh:** the same language with more to configure; the
+- **Zsh:** the same language with more to configure; the
 default on macOS 
 
