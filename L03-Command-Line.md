@@ -1,7 +1,7 @@
 # L03 — Command Line
 
 ## Why use it? 
-- **It composes** - Small tools joined by pipes do work no
+- **It composes** - Chain small tools with pipes to do work Small tools joined by pipes do work no
 single program was written for.
 - **It is complete** - A GUI shows the options in its menus;
 the CLI shows all of them, scripting ones included.
@@ -54,3 +54,7 @@ Windows
 | Search Text | `grep "txt"` |
 | Find File by Name | `find . -name "X"` |
 | Find File by Content | `grep -R "txt"` |
+
+## Pipes (very important):
+Pipes glue commands together in the Command line with a vertical bar symbol: "|". 
+They run from left to right with stdout of left one becoming the stdin of the command to the right.
