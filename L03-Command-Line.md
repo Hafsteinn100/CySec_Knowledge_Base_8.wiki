@@ -1,1 +1,11 @@
 # L03 — Command Line
+
+## Why use it? 
+- **It composes** - Small tools joined by pipes do work no
+single program was written for.
+- **It is complete** - A GUI shows the options in its menus;
+the CLI shows all of them, scripting ones included.
+- **It is repeatable** - A script runs the same way twice; clicks
+have to be remembered.
+- **It is where the work is** - Servers are headless, reached
+over SSH, and all that is left when a GUI will not start.
