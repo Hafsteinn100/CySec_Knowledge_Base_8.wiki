@@ -10,6 +10,6 @@ have to be remembered.
 - **It is where the work is** - Servers are headless, reached
 over SSH, and all that is left when a GUI will not start.
 
-The CLI (Command Line Interface / Command line) is also stable, as the commands are mostly the same across macOS and Linux for example.
+### The CLI (Command Line Interface / Command line) is also stable, as the commands are mostly the same across macOS and Linux for example.
 
 
