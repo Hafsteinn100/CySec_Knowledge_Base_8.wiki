@@ -25,3 +25,19 @@ carries .NET objects, not text
 - **CMD:** legacy and unmaintained, not deprecated
 - **WSL:** Bash / Zsh run in a Linux system inside
 Windows
+
+## Useful Navigation Comands:
+| **Action** | **Command (Bash/Zsh)** |
+|---|---|
+| Print Directory | `pwd` |
+| List Files | `ls` |
+| List Hidden Files | `ls -a` |
+| Change Dir | `cd` |
+| Create File | `touch file` |
+| Copy | `cp` |
+| Move/Rename | `mv` |
+| Delete | `rm` |
+| Force Delete | `rm -rf` |
+| Show the manual | `man <command>` |
+| History | `history` |
+| Reverse search in history | `CTRL+R` | 
