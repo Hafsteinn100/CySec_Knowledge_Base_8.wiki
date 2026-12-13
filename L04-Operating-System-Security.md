@@ -61,3 +61,13 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 **Least privilege**: give a process only the rights it needs, to limit the **"blast radius"**.
 
 
+## 5.Logs, auditing, FIM
+
+|---|---|---|
+|**Logs**|High-level events|Logins, sudo,crashes|
+|**Auditing**|Kernel-level system **call** tracking|"Process 402 tried open() on /etc/shadow, denied"|
+|**FIM**|Hashes critical files, alarm on change| /bin/login replaced by a trojan|
+
+
+
+
