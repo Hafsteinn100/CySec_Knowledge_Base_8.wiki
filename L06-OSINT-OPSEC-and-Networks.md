@@ -6,3 +6,8 @@
 * OSINT = Open Source Intelligence = finding info using only public and legal sources
 * No hacking. Like a detective who only uses what's already out there. The skill is putting small pieces together
 * Sources: Google, social media, Whois, public records, company reports, news, hidden info in PDFs, GitHub history
+
+## 2. Who uses it ?
+
+* Red team (pentesters): gather info before touching anything, find servers and employees to phish
+* Blue team (defenders): look for leaked passwords and leaked code online
