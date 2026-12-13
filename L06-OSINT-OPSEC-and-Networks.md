@@ -53,6 +53,19 @@ DNS is basically the phone book of the internet. The records show who a company 
 * passive = target doesn't notice (crt.sh), active = target sees it in their logs
 
 
+## 6. OPSEC
+
+OPSEC = not leaving a trail while investigating.
+
+|Method|Does|
+|---|---|
+|VM|keeps malware away from the real computer|
+|VPN / Tor|hides the IP|
+|Sock puppet|fake profile|
+
+* never log into personal accounts in the research VM
+
+
 
 
 
