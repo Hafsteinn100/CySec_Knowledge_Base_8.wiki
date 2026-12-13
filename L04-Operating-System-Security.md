@@ -109,7 +109,7 @@ Owner | chown | takeown
 Processes | ps aux, top, kill -9 PID | Get-Process, Stop-Process
 Services | systemctl start svc | Start-Service
 
-## ## 9. Further studies
+## 9. Further studies
 
 - **`NOPASSWD: find` for reading logs**: gives a root shell. Instead add students to the **`adm`** group or give read access with `setfacl`, so no sudo is needed
 - **Safer SUID**: fewer SUID binaries, **`nosuid`** mounts, Linux **capabilities**, SELinux/AppArmor
