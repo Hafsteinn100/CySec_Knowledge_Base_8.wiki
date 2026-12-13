@@ -98,6 +98,23 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
     - The rule names a **program**, not what you may do with it
 
 
+## 8.Commands
+
+<head></head>
+Action | Linux | Windows
+-- | -- | --
+Run as admin | sudo | Start-Process -Verb RunAs
+Permissions | chmod, ls -l | icacls, Get-Acl
+Owner | chown | takeown
+Processes | ps aux, top, kill -9 PID | Get-Process, Stop-Process
+Services | systemctl start svc | Start-Service
+
+## ## 9. Further studies
+
+- **`NOPASSWD: find` for reading logs**: gives a root shell. Instead add students to the **`adm`** group or give read access with `setfacl`, so no sudo is needed
+- **Safer SUID**: fewer SUID binaries, **`nosuid`** mounts, Linux **capabilities**, SELinux/AppArmor
+- **DMA / Thunderspy**: Thunderbolt devices read RAM directly, bypassing the kernel, so permissions and encryption don't help (keys are in RAM). Fix: **IOMMU** / Kernel DMA Protection, shut down instead of sleep
+
 
 
 
