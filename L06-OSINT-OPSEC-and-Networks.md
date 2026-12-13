@@ -20,10 +20,13 @@
 
 * special google commands to filter results:
 
-       |Command|Does|
-       |site:ru.is| only one website|
-       |filetype:pdf| only one filetype|
-       | intitle: "index of"| open server folders|
+|Command|Does|
+|---|---|
+|`site:ru.is`|only one website|
+|`filetype:pdf`|only one file type|
+|`intitle:"index of"`|open server folders|
+
+
 
 
 
