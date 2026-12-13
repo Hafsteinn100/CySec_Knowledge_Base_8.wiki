@@ -1,4 +1,4 @@
-# L05 — Cryptography
+****# L05 — Cryptography
 
 ## 1.Private Key = random number
 
@@ -122,7 +122,7 @@ Three ways to break a hash:
 
 ## 10. Further Studies / Good stuff to know:
 
-* Catching a tiny CA key: try small numbers as the private key and see if one fits. Nobody checked because a weak key still works
+* **Catching a tiny CA key**: try small numbers as the private key and see if one fits. Nobody checked because a weak key still works
 
 * **Password manager**: the master passwords unlock the vault on the device, not on a server. If the vault is stolen, only the strength of the master password protects it
 
