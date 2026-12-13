@@ -49,12 +49,24 @@ Three ways to break a hash:
 
 ## 4.Storing passwords
 
-* The server never saves the passwords, only its hash. At login it hashes what was typed and compares
-* Normal hashes like SHA-26 are too fast. If the database gets stolen, the attacker can try billions of guesses per second
-* So use a slow password hash: **Argon2id** (best) , scrypt, bcrypt , PBKDF2
-* These have a setting for how slow they are, and it should go up over time as computers get faster
+* The Server only stores the fingerprint (hash) of the password, never the password
+* At login it hashes what was typed and compares
+* Normal hashes like SHA-256 are too fast. A thief with the database can try billions of guesses per second
+* So passwords use a slow hash : **Argon2id** (best), scrypt, bcrypt , PBKDF2.
+  The slowness can be turned up over time
 
-Salt, pepper and noce:
+
+|---|---|---|---|
+|**Salt**|**Pepper**|**Nonce**|
+|What|random extra value per user| one secret value for the whole system| random number used once|
+|Secret?|no|yes|no|
+|Kept in| database|seperate vault|sent with the message|
+|Stops| premade hash lists (rainbow tables)|cracking if only the database is stolen| sending an old message again (replay)|
+
+
+
+
+
 
 
 
