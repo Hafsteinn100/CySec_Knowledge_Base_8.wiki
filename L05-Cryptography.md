@@ -87,3 +87,13 @@ Three ways to break a hash:
 * Problem : it doesn't show who is on the other side. An attacker can sit in the middle and talk to both = **Man in the Middle**. Certificates fix this
 
 
+
+## 7. Certificates
+
+* A certificate = an ID card for a website: "this key belongs to bank.com",
+  signed by a trusted authority (CA)
+* Format: X.509
+* Chain : website cert signed by an intermediate CA, signed by a root CA, and the root is built into the browser/OS
+* If one CA messes up, everyone is affected because the browser trusts all built-in-roots
+* Certificate Transparency = every certificate is written in a public log. Browsers rejects certs that arent in it, so fakes get noticed
+
