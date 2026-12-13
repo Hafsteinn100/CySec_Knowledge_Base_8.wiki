@@ -81,5 +81,26 @@ OPSEC = not leaving a trail while investigating.
 * open ports = possible way in, Nmap scans for them
 
 
+## 8. Physical and link layer
+
+* physical layer = cables and signals (attacks: wiretapping, jamming Wi-Fi)
+* physical access beats any software protection
+* link layer = delivery inside the same network (Ethernet, Wi-Fi, Bluetooth)
+* ARP = finds the MAC address for an IP
+
+
+## 9. Layer 2 attacks
+
+|Attack|What happens|Defence|
+|---|---|---|
+|ARP poisoning|attacker pretends to be the router (Man-in-the-Middle)|ARP inspection|
+|MAC flooding|switch gets overloaded and sends everything everywhere|port security|
+|Rogue access point|fake Wi-Fi that steals logins|VPN, avoid open Wi-Fi|
+|Deauth|kicks people off the Wi-Fi|WPA3|
+|BadUSB|USB stick acts like a keyboard|disable USB ports|
+
+* Bluetooth is insecure by design, best is to turn it off
+
+
 
 
