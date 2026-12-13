@@ -53,5 +53,8 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 * Complete mediation: check every access, every time
 * Passwords are stored as **hashes**, never plain text
 
+|**DAC (Discretionary)**|**MAC (Mandatory)**|
+|The **owner** decides (chmod) | The **system policy ** decides, users can't override|
+|Malware running as you can change your files| SELinux, iOS/Android: a web server can't read /home even as root|
 
 
