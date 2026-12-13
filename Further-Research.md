@@ -75,4 +75,40 @@
  
 **Answer:** Not with forward secrecy. TLS 1.3 agrees a fresh Diffie-Hellman key for each session and discards it, while the long-term key only signs the handshake, so old recordings stay encrypted.
 **Sources:** [Wikipedia – Forward secrecy](https://en.wikipedia.org/wiki/Forward_secrecy) · [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446)
+
+
+### Q: How can HTTPS inspection weaken security?
+**Raised in:** [L07 Network Security](L07-Network-Security)
+ 
+**Answer:** The inspecting box acts as a man-in-the-middle with a company root CA installed on all devices, which breaks end-to-end encryption and makes that CA a single high-value target. A 2017 study found that most intercepted connections had weaker security than the browser alone.
+ 
+**Sources:** [Durumeric et al., NDSS 2017](https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/security-impact-https-interception/)
+ 
+### Q: What is CSRF, and how does it differ from XSS?
+**Raised in:** [L08 Web Security](L08-Web-Security)
+ 
+**Answer:** In CSRF another website makes your browser send a request to a site you're logged into, and your cookie goes along automatically. XSS runs script inside the trusted site and can read its data; CSRF only sends requests. Defences: anti-CSRF tokens and `SameSite` cookies.
+ 
+**Sources:** [OWASP – CSRF](https://owasp.org/www-community/attacks/csrf)
+
+### Q: What happened in the 2024 Hong Kong deepfake scam?
+**Raised in:** [L09 AI Security](L09-AI-Security)
+ 
+**Answer:** An Arup finance employee joined a video call where the "CFO" and colleagues were all deepfakes, and made 15 transfers totalling about US$25.6 million. Prevention: confirm payments through a separate trusted channel (call back on a known number) and require approval by more than one person.
+ 
+**Sources:** [Fortune, May 2024](https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/)
+ 
+### Q: How does BeyondCorp trust a device, and what is its weak point?
+**Raised in:** [L11 Principles of Defense](L11-Principles-of-Defense)
+ 
+**Answer:** A device is trusted only if it is in the company inventory, has a device certificate and is up to date; an access proxy checks every request (complete mediation). The proxy is a single point of failure: if it is down nobody can work, and if it is compromised the attacker reaches everything.
+ 
+**Sources:** [Ward & Beyer, BeyondCorp](https://research.google/pubs/pub43231/)
+ 
+### Q: How does k-anonymity protect people in published data?
+**Raised in:** 2025 exam, question 26
+ 
+**Answer:** Quasi-identifiers such as age and postcode are generalised (age 34 → 30–39) so each record matches at least k−1 others, and no one can be singled out. If a whole group shares the same sensitive value, it still leaks (fix: l-diversity).
+ 
+**Sources:** [Wikipedia – k-anonymity](https://en.wikipedia.org/wiki/K-anonymity)
  
