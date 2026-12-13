@@ -90,6 +90,16 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 
 
 
+- **SUID**: runs with the **file owner's** rights. `passwd` uses it to write `/etc/shadow`
+    - Shows as `-rwsr-xr-x`, set with `chmod u+s`
+    - A bug in an SUID root binary = **root shell**. Attackers search with `find / -perm -4000`
+- **`sudo -l`**: `(root) NOPASSWD: /usr/bin/find` looks harmless, but
+    - `sudo find . -exec /bin/sh \; -quit` gives a **root shell** (same with `vim :!sh`, `less !sh`, see **GTFOBins**)
+    - The rule names a **program**, not what you may do with it
+
+
+
+
 
 
 
