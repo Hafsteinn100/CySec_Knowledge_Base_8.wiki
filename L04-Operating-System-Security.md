@@ -32,3 +32,26 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 
 
 
+## 3.Linux/ macOS / Windows
+
+* **Unix:**"everything is a file" (accessed through file descriptors)
+* **Linux** = the kernel (1991), **monolithic**:drivers run in kernel space, so a bad driver = a kernel exploit
+* **macOS** = Darwin , **XNU** Kernel (Mach + BSD)
+
+||Unix|Windows|
+|---|---|---|
+|Config|Text files (/etc/)|**Registry** (central database)|
+|Resources|Files|Objects through **handles**|
+
+
+
+## 4. OS security
+
+* TCB (Trusted Computing Base): all mechanism that enforce security
+* The OS is the gatekeeper between subjects (users, processes) and **objects** (files, hardware): **authentication** (who are you?) + **authorisation** (are you allowed ?)
+
+* Complete mediation: check every access, every time
+* Passwords are stored as **hashes**, never plain text
+
+
+
