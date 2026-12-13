@@ -10,3 +10,10 @@ An event driven Programm that manages the hardware state. It sits between applic
 |Mode|**Kernel mode** (privileged) |User mode (restricted)|
 |Acess|Direct acess to hardware and memory|Must ask the kernel|
 
+
+* Abstraction: hardware is messy, so the OS offers clean APIs, the system calls( printf(), fopen() switch to kernel mode, do the work, return)
+* Arbitration : shares CPU,RAM and I/O through time + space multiplexing, with **isolation** so one process cant crash another
+
+
+
+
