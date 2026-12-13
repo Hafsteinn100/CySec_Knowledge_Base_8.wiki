@@ -11,3 +11,13 @@
 
 * Red team (pentesters): gather info before touching anything, find servers and employees to phish
 * Blue team (defenders): look for leaked passwords and leaked code online
+* Criminals:
+            * Target profiling: Linkedin shows the IT admins and the tech used
+            * Spear phishing: personal fake email using social media info
+            * Doxing: finding someones real name/adress
+
+## 3. Google Dorking
+
+
+
+
