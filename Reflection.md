@@ -3,7 +3,7 @@
 ## Group members
 | Full name | Student ID |
 |Nökkvi Viðar Viðarsson |2603062860|
-| | |
+|Nökkvi Viðar Viðarsson | 2603062860|
 
 ## Structure of the wiki
 - **Home**: The entry point: what the knowledge base is and links to each section.
