@@ -40,7 +40,7 @@ Three ways to break a hash:
 |---|---|---|
 |**Attack**|**In simple words**|**When it's needed**|
 |Preimage|have a file, make a different file with the same hash|faking a contract that's already signed|
-|Collision|make any two files with the same hash|
+|Collision|make any two files with the same hash|attacker writes two contracts, victim signs the harmless one, attacker swaps it|
 
 
 
