@@ -27,6 +27,17 @@
 |`intitle:"index of"`|open server folders|
 
 
+## 4. Tools
+
+|Tool|Used for|
+|---|---|
+|Sherlock|accounts from a username|
+|Google Lens, TinEye|reverse image search|
+|EXIF|info inside photos (date, camera, GPS)|
+|Whois|who owns a domain|
+|Wayback Machine|old/deleted versions of websites|
+|Wappalyzer|what software a site runs, old version = weak spot|
+
 
 
 
