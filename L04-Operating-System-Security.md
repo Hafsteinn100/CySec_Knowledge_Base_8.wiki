@@ -25,3 +25,10 @@ An event driven Programm that manages the hardware state. It sits between applic
 * File system: turns disk blocks into files/paths, manages metadata, uses **journaling** to stay consistent after power loss
 
 
+**Ring 0: Kernel mode**                       **Ring3: User mode**
+
+All instructions, memory maps, interrupts     Restricted, no direct hardware
+
+
+
+
