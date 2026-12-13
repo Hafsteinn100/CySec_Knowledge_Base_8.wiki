@@ -69,12 +69,21 @@ Three ways to break a hash:
 * Wi-Fi (WPA2) uses the network name as the salt , so "NETGEAR" is easier to crack than a unique name
 
 
+## 5. Randomness
 
+* Every key, salt and nonce has to be truly unguessable
+* PRNG, = looks random but can be predicted. Not for keys
+* CSPRNG = can't be predicted. Safe
+* Random numbers come from the OS (/dev/urandom), never homemade
+* Same nonce used twice when signing = private keys leaks
+* A badly made key(like a CA key that was just "4") still works normally , so nobody notices until someone guesses it
 
+## 6. Using both kinds together 
 
-
-
-
-
+* Slow mailbox method (**Diffie -Hellman**) to agree on a shared key
+* Fast house-key method to encrypt the actual data
+* Diffie - Hellman : both sides mix their own secret with the other's public value and get the same key, without sending it
+* Used in HTTPS , SSH , WhatsApp , WPA3 WIFI 
+* Problem : it doesn't show who is on the other side. An attacker can sit in the middle and talk to both = **Man in the Middle**. Certificates fix this
 
 
