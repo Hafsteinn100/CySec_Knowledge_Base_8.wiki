@@ -15,5 +15,13 @@ An event driven Programm that manages the hardware state. It sits between applic
 * Arbitration : shares CPU,RAM and I/O through time + space multiplexing, with **isolation** so one process cant crash another
 
 
+## 2.Key functions 
+
+* Program = code on disk · Process = program running in RAM
+* Context switch: save registers to the PCB (Process Control Block), load the next process, which gives the illusion of parallelism
+* Virtual memory: every process thinks it owns all memory. The MMU maps the virtual to physical addresses, so processes cant touch each others memory of the kernels
+* Segfault: access to an address with no mapping
+* I/O : request -> process sleeps -> hardware interrupt -> ISR runs -> process back to Ready (no busy-waiting)
+* File system: turns disk blocks into files/paths, manages metadata, uses **journaling** to stay consistent after power loss
 
 
