@@ -16,5 +16,23 @@
 | **Signature** | has of the message signed with the private key | integrity + authenticity + non reputation | (anyone can verify with the public key) |
 
 
+Good crypto hash: 
+
+* can't go backwards from the hash to the input
+* can't find a second input  with the same hash
+* can't find any two inputs with the same hash
+* change one letter and the whole hash changes
+
+Which one to use:
+
+* Check that a file didn't get damaged: hash
+* store passwords : **Argon2id**
+* send secret data: symmetric encryption in **AEAD** mode (encrypts and checks nothing was changed)
+* proved a message is real to someone else who has the same key: MAC
+* prove a message is real to anyone: signature
+* make a shared key with a stranger : Diffle- Hellman + certificate
+
+
+
 
 
