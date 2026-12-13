@@ -13,9 +13,18 @@
   - **Online Resources**: A list of links with a description.
   - **Further Research**: The "Further Studies" questions from the lectures.
 - **About**: This reflection.
+
 ## Collaborative process
+
+
 ### What worked
+- **Structure first** One member set up the whole skeleton, that was a great contribution and helped everybody.
+- **A shared template** We had a shared template throughout our Wiki and it made our work easier.
 
 ### What was hard
+- **Consistency.** We had a great template that we followed but keeping the styles consistent across all the pages was difficult.  
 
 ### How each member contributed
+
+### What we could do differently 
+Start writing after each lecture instead of doing it all in the end. Agree on each member task in the first week and review each other's pages sooner.
