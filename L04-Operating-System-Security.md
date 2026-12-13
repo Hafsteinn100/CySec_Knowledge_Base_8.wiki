@@ -62,7 +62,7 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 
 
 ## 5.Logs, auditing, FIM
-
+|Type|What it records|Example|
 |---|---|---|
 |**Logs**|High-level events|Logins, sudo,crashes|
 |**Auditing**|Kernel-level system **call** tracking|"Process 402 tried open() on /etc/shadow, denied"|
@@ -70,7 +70,7 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 
 * Logs are **not tamper-proof** (root can edit them), so ship them to another host
 * **Linux audit**: /var/log/, journalctl -u ssh -p err (-b boot, -f live, -k kernel)
-* **Windows**: auditpool - **macOS**:BSM (auditreduce , praudit)
+* **Windows**: auditpol - **macOS**:BSM (auditreduce , praudit)
 
 ## 6.Attacks
 
@@ -79,12 +79,12 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 * **TOCTOU**: OS checks temp.txt -> attacker swaps it for a **symlink to /etc/shadow** -> OS writes to the password file
 * **Command injection**: rm $filename with input file.txt; rm -rf /
 * **Privilege escalation** (to root): a **grant thats too broad** ( no bug needed) or a **buggy program**. Thirty party **drivers** are the weak link
-**Rootkit**: hides itself (filters ls/ps output) and keeps access
+*  **Rootkit**: hides itself (filters ls/ps output) and keeps access
 * **Zero-day** : unknown to the vendor, so rely on **defense in depth**
 
 ## 7.Permissions 
-
 |Linux **(POSIX)**|**Windows**(**ACL**)|
+|---|---|
 |user/group/others - r=4 w=2 x=1 | ACLs only, per user/group|
 |755 = rwxr-xr-x|**Inheritance** from parent folders|
 
@@ -100,7 +100,6 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 
 ## 8.Commands
 
-<head></head>
 Action | Linux | Windows
 -- | -- | --
 Run as admin | sudo | Start-Process -Verb RunAs
@@ -115,10 +114,17 @@ Services | systemctl start svc | Start-Service
 - **Safer SUID**: fewer SUID binaries, **`nosuid`** mounts, Linux **capabilities**, SELinux/AppArmor
 - **DMA / Thunderspy**: Thunderbolt devices read RAM directly, bypassing the kernel, so permissions and encryption don't help (keys are in RAM). Fix: **IOMMU** / Kernel DMA Protection, shut down instead of sleep
 
+## More key concepts
+- **Stack canary:** a secret value before the return address; if it's overwritten, the program stops (with ASLR and NX, this is defence in depth)
+- **auditctl:** `sudo auditctl -w /etc/shadow -p wa -k pw` logs writes to a file, and `ausearch -k pw` finds them
+- **cron:** `30 3 * * * root /path/x.sh` runs at 03:30 every day as root. A root job running a world-writable script is a privilege escalation path
 
+## Connections
+- Shell and chmod: [L03](L03-Command-Line)
+- Buffer overflow in practice: [L10](L10-Binary-Exploitation)
+- Least privilege: [L11](L11-Principles-of-Defense)
 
-
-
-
-
-
+## Sources
+- L04 slides, Stephan Schiffel, RU 2026
+- [GTFOBins](https://gtfobins.github.io/)
+- [auditctl man page](https://man7.org/linux/man-pages/man8/auditctl.8.html)
