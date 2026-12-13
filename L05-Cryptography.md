@@ -8,7 +8,6 @@
 ## 2. The five primitives
 
 | Primitive | What it is | Provides | Missing |
-
 |---|---|---|---|
 | **Hash** | one-way, fixed size, same input = same output | Integrity | secrecy, autheniticity (Eve can swap message and hash) |
 | **Symmetric** | one shared key, fast | confidentiality | integrity on its own |
