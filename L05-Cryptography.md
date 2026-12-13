@@ -64,6 +64,11 @@ Three ways to break a hash:
 |Stops| premade hash lists (rainbow tables)|cracking if only the database is stolen| sending an old message again (replay)|
 
 
+* Salt : two users with "123456" gets different hashes, so each account has to be cracked one by one
+* Cracking = try common leaked passwords + small passwords + small changes (add 2024, capital letter, a to @)
+* Wi-Fi (WPA2) uses the network name as the salt , so "NETGEAR" is easier to crack than a unique name
+
+
 
 
 
