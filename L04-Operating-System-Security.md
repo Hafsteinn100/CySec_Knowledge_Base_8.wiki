@@ -68,6 +68,30 @@ All instructions, memory maps, interrupts     Restricted, no direct hardware
 |**Auditing**|Kernel-level system **call** tracking|"Process 402 tried open() on /etc/shadow, denied"|
 |**FIM**|Hashes critical files, alarm on change| /bin/login replaced by a trojan|
 
+* Logs are **not tamper-proof** (root can edit them), so ship them to another host
+* **Linux audit**: /var/log/, journalctl -u ssh -p err (-b boot, -f live, -k kernel)
+* **Windows**: auditpool - **macOS**:BSM (auditreduce , praudit)
+
+## 6.Attacks
+
+* **Buffer overflow**: C/C++ has no bounds checking, so the attacker overwrites the return address and jumps to shell code
+     * Defense: **ASLR** (random adresses) + **DEP/NX** (non-executable stack)
+* **TOCTOU**: OS checks temp.txt -> attacker swaps it for a **symlink to /etc/shadow** -> OS writes to the password file
+* **Command injection**: rm $filename with input file.txt; rm -rf /
+* **Privilege escalation** (to root): a **grant thats too broad** ( no bug needed) or a **buggy program**. Thirty party **drivers** are the weak link
+**Rootkit**: hides itself (filters ls/ps output) and keeps access
+* **Zero-day** : unknown to the vendor, so rely on **defense in depth**
+
+## 7.Permissions 
+
+|Linux **(POSIX)**|**Windows**(**ACL**)|
+|user/group/others - r=4 w=2 x=1 | ACLs only, per user/group|
+|755 = rwxr-xr-x|**Inheritance** from parent folders|
+
+
+
+
+
 
 
 
