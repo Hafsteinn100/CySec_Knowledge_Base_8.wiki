@@ -14,3 +14,13 @@
 | Privacy | [k-anonymity](#q-how-does-k-anonymity-protect-people-in-published-data) |
  
 ---
+
+
+### Q: How did WannaCry spread on its own?
+**Raised in:** [L01 Introduction](L01-Introduction)
+ 
+**Answer:** WannaCry (2017) was a ransomware worm that scanned for machines with SMB (port 445) open and exploited the SMBv1 flaw MS17-010 using EternalBlue, an NSA exploit leaked by the Shadow Brokers. The flaw allowed remote code execution, so no user had to click anything, and each victim started scanning for the next. A patch had been out for two months, so only unpatched systems were hit.
+ 
+**Sources:** [Wikipedia – WannaCry](https://en.wikipedia.org/wiki/WannaCry_ransomware_attack) · [Microsoft MS17-010](https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010)
+
+
