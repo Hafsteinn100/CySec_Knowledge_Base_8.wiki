@@ -77,3 +77,38 @@
 | `whois` | Look up who registered a domain or IP range: registrar, creation/expiry dates, name servers, sometimes contact details (often hidden for privacy/GDPR) | `whois example.com` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/whois.1.html) |
 | `dig` | Query DNS records: `A` (IPv4), `MX` (mail), `NS` (name servers), `TXT` (e.g. SPF, verification tokens). `+short` gives just the answer, `-x` does a reverse lookup | `dig example.com MX +short`, `dig -x 8.8.8.8` | Linux / macOS | [BIND docs](https://bind9.readthedocs.io/en/latest/manpages.html#dig-dns-lookup-utility) |
 | crt.sh | Search Certificate Transparency logs for every TLS certificate issued for a domain. Reveals subdomains (e.g. `dev.`, `vpn.`) without ever touching the target, so it's passive recon | Search `%.example.com` on the site | Web | [crt.sh](https://crt.sh/) |
+
+
+
+## Forensics & File Analysis
+
+| Name | Purpose | Syntax / Example | OS | Documentation |
+|---|---|---|---|---|
+| `strings` | Print readable text inside a binary or memory dump | `strings mem.dump \| grep -i flag` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/strings.1.html) |
+| `file` | Identify a file's real type from its content | `file suspicious.bin` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/file.1.html) |
+| `exiftool` | Read metadata (GPS, author, camera, software) in images and documents | `exiftool photo.jpg` | Linux / macOS / Windows | [ExifTool](https://exiftool.org/) |
+| `volatility` | Analyse a RAM image (processes, connections, secrets) | `vol -f mem.raw windows.pslist` | Linux / macOS / Windows | [Volatility 3 docs](https://volatility3.readthedocs.io/) |
+| `dmesg` | Show kernel messages (devices, drivers, USB plugged in) | `dmesg \| tail` | Linux | [man page](https://man7.org/linux/man-pages/man1/dmesg.1.html) |
+| `auditctl` / `ausearch` | Create audit rules and search the records they produce | `auditctl -w /etc/shadow -p wa -k pw` then `ausearch -k pw` | Linux | [man page](https://man7.org/linux/man-pages/man8/auditctl.8.html) |
+| `Get-WinEvent` | Read Windows event logs | `Get-WinEvent -LogName Security -MaxEvents 20` | Windows (PowerShell) | [Microsoft docs](https://learn.microsoft.com/powershell/module/microsoft.powershell.diagnostics/get-winevent) |
+| `qemu-img` | Convert or inspect virtual disk images | `qemu-img convert -f vmdk -O qcow2 a.vmdk a.qcow2` | Linux / macOS / Windows | [QEMU docs](https://www.qemu.org/docs/master/tools/qemu-img.html) |
+
+## Networking & Remote Access (extra)
+
+| Name | Purpose | Syntax / Example | OS | Documentation |
+|---|---|---|---|---|
+| `smbclient` | List and access SMB (Windows) shares | `smbclient -L //10.0.0.5 -N` | Linux / macOS | [Samba docs](https://www.samba.org/samba/docs/current/man-html/smbclient.1.html) |
+| `nc` (netcat) | Open a raw TCP/UDP connection, test a port | `nc -v 10.0.0.5 4331` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/ncat.1.html) |
+| `scp` | Copy files over SSH | `scp file.txt user@host:/tmp/` | Linux / macOS / Windows | [OpenBSD man page](https://man.openbsd.org/scp) |
+| `ssh -L` | Local port forwarding through a jump host | `ssh -L 8000:target:4331 user@jump -N` | Linux / macOS / Windows | [OpenBSD man page](https://man.openbsd.org/ssh) |
+| `ip neigh` / `ss` | Show the ARP table / listening ports | `ip neigh` · `ss -tunlp` | Linux | [ip-neighbour](https://man7.org/linux/man-pages/man8/ip-neighbour.8.html), [ss](https://man7.org/linux/man-pages/man8/ss.8.html) |
+
+## Text & Binary Utilities (extra)
+
+| Name | Purpose | Syntax / Example | OS | Documentation |
+|---|---|---|---|---|
+| `tr` | Translate or delete single characters | `tr 'a-z' 'A-Z' < f.txt` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/tr.1.html) |
+| `xargs` | Turn input lines into arguments for a command | `find . -name '*.tmp' \| xargs rm` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/xargs.1.html) |
+| `objdump -d` | Disassemble a binary (find function addresses) | `objdump -d ./program \| grep reachMe` | Linux | [man page](https://man7.org/linux/man-pages/man1/objdump.1.html) |
+| `ROPgadget` | Find ROP gadgets such as `pop rdi; ret` | `ROPgadget --binary ./program \| grep "pop rdi"` | Linux / macOS | [GitHub](https://github.com/JonathanSalwan/ROPgadget) |
+
