@@ -122,7 +122,13 @@ Three ways to break a hash:
 
 ## 10. Further Studies / Good stuff to know:
 
-* 
+* Catching a tiny CA key: try small numbers as the private key and see if one fits. Nobody checked because a weak key still works
+
+* **Password manager**: the master passwords unlock the vault on the device, not on a server. If the vault is stolen, only the strength of the master password protects it
+
+* Quantum Computers: break the mailbox-type crypto (Diffie- Hellman), signatures, certificates). Hashes and AES are mostly fine with bigger keys (AES-256)
+
+* Forward secrecy: every session gets a temporary key that's thrown away after. Stealing the server's main key later doesn't unlock old recorded traffic.
 
 
 
