@@ -2,7 +2,7 @@
 
 ## Group members
 | Full name | Student ID |
-|---|---|
+|Nökkvi Viðar Viðarsson |2603062860|
 | | |
 
 ## Structure of the wiki
