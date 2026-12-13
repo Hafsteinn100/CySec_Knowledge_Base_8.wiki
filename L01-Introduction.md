@@ -38,3 +38,31 @@ Both **Proactive** and **Reactive**, also **Technical** and **Human**:
 | **Olympic Games / Stuxnet (2009)** | USB into air-gapped network → Siemens PLCs | ~1,000 centrifuges destroyed; first cyberweapon with physical damage | 4 Windows zero-days, stolen certificates, hardcoded password |
 | **Ukraine Power Grid (2015)** | Spear-phishing (BlackEnergy) → VPN → remote control of breakers | ~225,000 people without power | Macros, no MFA on VPN, poor IT/OT separation |
 | **WannaCry (2017)** | Ransomware worm via SMB (EternalBlue) | 200,000+ machines, 150 countries, NHS disrupted | Unpatched SMBv1 (MS17-010), Windows XP |
+
+
+
+## Attack surface: three kinds
+- **Digital:** public websites, APIs, open ports, unpatched OS, third-party supply chain
+- **Physical:** laptops, USB drives, IoT, open doors
+- **Human:** phishing links, social manipulation, weak passwords, insiders
+- **Reduce it:** remove unused services, segment (VLANs, firewalls, Zero Trust), least privilege, patching, training
+
+## More history
+Creeper 1971 (first worm, printed a message) · North Korea trains cyber warriors 1986 (Mirim College) · Aurora 2007 (30 lines of code destroy a generator) · Mirai 2016 (IoT default passwords → record DDoS: Netflix, Twitter, GitHub down)
+
+## Malware
+Worm (spreads itself) · trojan (hides in legit software) · ransomware · persistence (survives reboot) · command and control
+
+## More on threats and defence
+- Also: unauthorised modification, unauthorised disclosure, forgery, repudiation, information warfare (targets people, not machines)
+- Security = prevent what you can, detect what you can't, respond and recover
+- **Privacy** = who has the right to the data; **security** = how access is enforced
+
+## Connections
+Design principles → [L11](L11-Principles-of-Defense) · WannaCry/SMB → [L07](L07-Network-Security) · phishing → [L14](L14-Phishing)
+
+## Question
+**Why isn't a CVSS 9.8 automatically urgent for you?** It rates the flaw in general; if you don't run or expose the service, your risk is low.
+
+## Sources
+L01 slides, Stephan Schiffel, RU 2026 · [CCDCOE: Ukraine 2015](https://cyberlaw.ccdcoe.org/wiki/Power_grid_cyberattack_in_Ukraine_(2015)) · [Cloudflare: Mirai](https://blog.cloudflare.com/inside-mirai-the-infamous-iot-botnet-a-retrospective-analysis/) · [cve.org](https://www.cve.org/)
