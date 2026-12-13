@@ -97,3 +97,32 @@ Three ways to break a hash:
 * If one CA messes up, everyone is affected because the browser trusts all built-in-roots
 * Certificate Transparency = every certificate is written in a public log. Browsers rejects certs that arent in it, so fakes get noticed
 
+
+
+## 8. Keys
+
+
+* ssh-kegyen -t ed25519 makes two files:
+   * id_ed25519.pub = public, fine to share
+   * id_ed25519 = private, never share
+* Key leaked = replace it and everything that trusted it
+
+
+## 9.Rules
+
+* Don't make your own crypto, use a known library
+* No private keys in git or logs
+* Random numbers from the OS
+* Replace leaked or weak keys
+* Renew certificates before they expire
+* Salt passwords, make hashing slower over time
+* Always AEAD encryption
+
+
+
+## 10. Further Studies / Good stuff to know:
+
+* 
+
+
+
