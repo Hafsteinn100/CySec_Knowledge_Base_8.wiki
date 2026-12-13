@@ -43,5 +43,21 @@ Three ways to break a hash:
 |Collision|make any two files with the same hash|attacker writes two contracts, victim signs the harmless one, attacker swaps it|
 
 
+* **MD5** and **SHA-1** are broken (collision found), so don't use them for signing
+
+
+
+## 4.Storing passwords
+
+* The server never saves the passwords, only its hash. At login it hashes what was typed and compares
+* Normal hashes like SHA-26 are too fast. If the database gets stolen, the attacker can try billions of guesses per second
+* So use a slow password hash: **Argon2id** (best) , scrypt, bcrypt , PBKDF2
+* These have a setting for how slow they are, and it should go up over time as computers get faster
+
+Salt, pepper and noce:
+
+
+
+
 
 
