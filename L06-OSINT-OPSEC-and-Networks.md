@@ -40,6 +40,18 @@
 
 
 
+## 5. DNS and certificates
+
+DNS is basically the phone book of the internet. The records show who a company works with:
+
+|Record|Shows|
+|---|---|
+|MX|who handles their email|
+|SPF|who can send email in their name|
+|DMARC|what happens to fake emails|
+
+* passive = target doesn't notice (crt.sh), active = target sees it in their logs
+
 
 
 
