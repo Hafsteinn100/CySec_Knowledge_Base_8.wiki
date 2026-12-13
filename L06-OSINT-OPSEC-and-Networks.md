@@ -66,7 +66,19 @@ OPSEC = not leaving a trail while investigating.
 * never log into personal accounts in the research VM
 
 
+## 7. Network basics
 
+* switch = connects devices in the same network
+* router = connects different networks
+
+|Address|Example|
+|---|---|
+|MAC (local)|00:1A:2B:3C:4D:5E|
+|IP (internet)|192.168.1.15|
+|Domain|canvas.ru.is|
+|Port|80 (HTTP), 22 (SSH)|
+
+* open ports = possible way in, Nmap scans for them
 
 
 
