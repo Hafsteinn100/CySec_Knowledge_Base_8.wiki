@@ -3,7 +3,7 @@
 ## Group members
 | Full name | Student ID |
 |Nökkvi Viðar Viðarsson |2603062860|
-| ||
+|Ívar Orri Tómasson |0909062750|
 
 ## Structure of the wiki
 - **Home**: The entry point: what the knowledge base is and links to each section.
@@ -33,6 +33,6 @@
 | chrissverrir | L01 Introduction, L04 Operating System Security, L05 Cryptography, L06 OSINT, OPSEC and Networks |
 | Hafsteinn100 | L01 Introduction, L03 Command Line, L04 Operating System Security, introduction page |
 | oppenheimerMX | Further Research, Tools and Commands, Reflection |
-
+| Ivar-ux | L11 Principles of Defense, L14 Phishing |
 ### What we could do differently
 Start writing after each lecture instead of doing it all at the end. Agree on each member's tasks in the first week and review each other's pages sooner.
