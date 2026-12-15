@@ -1,4 +1,4 @@
-****# L05 — Cryptography
+# L05 — Cryptography
 
 ## 1.Private Key = random number
 
@@ -12,7 +12,7 @@
 | **Hash** | one-way, fixed size, same input = same output | Integrity | secrecy, autheniticity (Eve can swap message and hash) |
 | **Symmetric** | one shared key, fast | confidentiality | integrity on its own |
 | **Asymmetric** | public + private key | confidentiality without a shared secret | slow, only small inputs|
-| ** MAC** (HMAC | hash with a key, needs a pre - shared secret | integrity + authenticity | non-repudation , replay protection |
+| **MAC** (HMAC) | hash with a key, needs a pre - shared secret | integrity + authenticity | non-repudation , replay protection |
 | **Signature** | has of the message signed with the private key | integrity + authenticity + non reputation | (anyone can verify with the public key) |
 
 
@@ -37,8 +37,9 @@ Which one to use:
 
 Three ways to break a hash:
 
-|---|---|---|
+
 |**Attack**|**In simple words**|**When it's needed**|
+|---|---|---|
 |Preimage|have a file, make a different file with the same hash|faking a contract that's already signed|
 |Collision|make any two files with the same hash|attacker writes two contracts, victim signs the harmless one, attacker swaps it|
 
@@ -56,8 +57,9 @@ Three ways to break a hash:
   The slowness can be turned up over time
 
 
+
+| |**Salt**|**Pepper**|**Nonce**|
 |---|---|---|---|
-|**Salt**|**Pepper**|**Nonce**|
 |What|random extra value per user| one secret value for the whole system| random number used once|
 |Secret?|no|yes|no|
 |Kept in| database|seperate vault|sent with the message|

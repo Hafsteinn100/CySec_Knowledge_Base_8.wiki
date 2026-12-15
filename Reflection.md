@@ -1,10 +1,12 @@
 # Reflection
 
-## Group members
-| Full name | Student ID |
-|Nökkvi Viðar Viðarsson |2603062860|
-|Ívar Orri Tómasson |0909062750|
-|Atli Þór Hilmarsson |1903062160|
+## Group members 
+- Elvar Eldjárn Kristjánsson
+- Nökkvi Viðar Viðarsson
+- Ívar Orri Tómasson
+- Atli Þór Hilmarsson
+- Christian Sverrir Lechler
+- Hafsteinn Hugi Hilmarsson
 
 ## Structure of the wiki
 - **Home**: The entry point: what the knowledge base is and links to each section.
@@ -30,7 +32,7 @@
 ### How each member contributed
 | Member (GitHub) | Contribution |
 |---|---|
-| ElvarEldjarn | Wiki structure (Home, sidebar, section pages, lecture templates), Glossary, Online Resources, Tools and Commands |
+| ElvarEldjarn | Wiki structure (Home, sidebar, section pages, lecture templates), Glossary, Online Resources, Tools and Commands, L04, L10|
 | chrissverrir | L01 Introduction, L04 Operating System Security, L05 Cryptography, L06 OSINT, OPSEC and Networks |
 | Hafsteinn100 | L01 Introduction, L03 Command Line, L04 Operating System Security, introduction page |
 | oppenheimerMX | Further Research, Tools and Commands, Reflection |

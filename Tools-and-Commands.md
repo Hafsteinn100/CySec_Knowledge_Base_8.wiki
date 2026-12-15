@@ -98,9 +98,9 @@
 | Name | Purpose | Syntax / Example | OS | Documentation |
 |---|---|---|---|---|
 | `smbclient` | List and access SMB (Windows) shares | `smbclient -L //10.0.0.5 -N` | Linux / macOS | [Samba docs](https://www.samba.org/samba/docs/current/man-html/smbclient.1.html) |
-| `nc` (netcat) | Open a raw TCP/UDP connection, test a port | `nc -v 10.0.0.5 4331` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/ncat.1.html) |
+| `nc` (netcat) | Open a raw TCP/UDP connection, test a port | `nc -v <target> <port>` | Linux / macOS | [man page](https://man7.org/linux/man-pages/man1/ncat.1.html) |
 | `scp` | Copy files over SSH | `scp file.txt user@host:/tmp/` | Linux / macOS / Windows | [OpenBSD man page](https://man.openbsd.org/scp) |
-| `ssh -L` | Local port forwarding through a jump host | `ssh -L 8000:target:4331 user@jump -N` | Linux / macOS / Windows | [OpenBSD man page](https://man.openbsd.org/ssh) |
+| `ssh -L` | Local port forwarding through a jump host | `ssh -L 8000:<target>:<port> user@jump -N` | Linux / macOS / Windows | [OpenBSD man page](https://man.openbsd.org/ssh) |
 | `ip neigh` / `ss` | Show the ARP table / listening ports | `ip neigh` · `ss -tunlp` | Linux | [ip-neighbour](https://man7.org/linux/man-pages/man8/ip-neighbour.8.html), [ss](https://man7.org/linux/man-pages/man8/ss.8.html) |
 
 ## Text & Binary Utilities (extra)

@@ -2,7 +2,7 @@
 
 ## Network layer
 - IP is best effort, no guarantees, IPv4 = 32 bits, private 10/8, 172.16/12, 192.168/16, localhost 127.0.0.1
-- **CIDR:** `10.137.0.18/28` = 16 addresses, 14 hosts (network .16, broadcast .31)
+- **CIDR:** `192.168.1.18/28` = 16 addresses, 14 hosts (network .16, broadcast .31)
 - **NAT:** many hosts behind one address, **not a firewall**
 - Routing hop by hop, longest prefix wins, **BGP hijack:** nobody verifies (Pakistan vs YouTube 2008), fix RPKI
 
@@ -29,9 +29,9 @@ Firewall: default deny, VPN: encrypted tunnel, not anonymity, Tor: site sees the
 
 ~~~bash
 ss -tunlp                       # listening ports
-nmap -sn 10.137.0.0/28          # who is up
-nmap -sV -p- 10.137.0.5         # all ports + versions
-ssh -L 8000:TARGET:4331 user@JUMP -N   # tunnel via jump host
+nmap -sn <subnet>               # who is up
+nmap -sV -p- <target>         # all ports + versions
+ssh -L 8000:TARGET:<port> user@JUMP -N   # tunnel via jump host
 ~~~
 
 ## Connections
