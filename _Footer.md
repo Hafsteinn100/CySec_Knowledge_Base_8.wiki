@@ -1,25 +1,38 @@
-# L11 — Principles of Defense
+# L14 — AI and Phishing Websites (guest: Giovanni Apruzzese)
 
-## Basics
-- Attacker needs one path · Risk = likelihood × impact · handle it: mitigate, avoid, accept, transfer
-- Security that's too hard gets bypassed
-
-## Design principles
-Least privilege · fail-safe defaults · economy of mechanism · complete mediation · open design · least common mechanism · psychological acceptability
+- Phishing keeps growing; blocklists are the main defence
+- ML detectors use URL, HTML, reputation and looks; logo detectors only know listed brands
+- Evasion: change URL/HTML · adversarial logos · **LogoMorph** (diffusion model makes new logos) · delayed rendering (pixelation, curtain)
+- Attacker must fool the detector **and** the person. User study (N=150): only 23% who spotted phishing mentioned the logo; ~70% of delayed-rendering pages were trusted
 
 ## Defence in depth
-Layers: physical, technical, administrative · controls: preventive, detective, corrective · patching: owner, inventory, exposed first, test
-
-## Frameworks, law, incidents
-- ISO 27000, NIST CSF, CIS, OWASP · GDPR, NIS2, CRA, DORA · Iceland articles 228 (access) and 257 (damage)
-- Assume breach, keep evidence, ship logs to another host · **RPO** = data we can lose, **RTO** = time we can be down · 3-2-1 backups
-- Stay in scope · coordinated disclosure, 90 days · **Zero Trust:** never trust, always verify
+When the detector says "unknown" (treated as benign), the human layer must catch it, then MFA or passkeys.
 
 ## Connections
-CIA → [L01](L01-Introduction) · sudo/SUID → [L04](L04-Operating-System-Security) · STRIDE → [L12](L12-Threat-Modelling)
+OSINT → [L06](L06-OSINT-OPSEC-and-Networks) · passkeys → [L08](L08-Web-Security) · defence in depth → [L11](L11-Principles-of-Defense)
 
-## Question (Further Studies)
-**How does BeyondCorp trust a device, and what's its weak point?** Device inventory and certificates plus user identity, checked at an access proxy on every request; the proxy is a single point of failure. See [Further Research](Further-Research).
+## Question
+**A LogoMorph page gets past the detector. What stops it?** The user, and if they're fooled, MFA or passkeys.
 
 ## Sources
-L11 slides, Stephan Schiffel, RU 2026 · [Saltzer & Schroeder](https://www.cs.virginia.edu/~evans/cs551/saltzer/) · [NIST CSF](https://www.nist.gov/cyberframework)
+L14 slides, Giovanni Apruzzese, RU 2026 · [APWG Phishing Trends](https://apwg.org/trendsreports/)
+Reflection (everyone · replace the empty sections)
+## Group members
+| Full name | Student ID | GitHub |
+|---|---|---|
+| Christian Sverrir Lechler | (fill in) | chrissverrir |
+| Hafsteinn Hugi Hilmarsson | (fill in) | Hafsteinn100 |
+| (fill in) | (fill in) | ElvarEldjarn |
+| (fill in) | (fill in) | oppenheimerMX |
+| Atli (fill in surname) | (fill in) | (fill in) |
+| Ívar (fill in surname) | (fill in) | (fill in) |
+
+## How each member contributed
+- **chrissverrir:** (e.g. set up the wiki skeleton, glossary, tools page, L01, L02)
+- **Hafsteinn100:** (e.g. L03, L07, L08)
+- **ElvarEldjarn:** (e.g. L04, L10)
+- **oppenheimerMX:** (e.g. L05, L12)
+- **Atli:** (e.g. L06, L09, L13)
+- **Ívar:** (e.g. L11, L14)
+
+The group had 10 members; 6 contributed. We tried to contact the others on (date / channel) without a reply, and informed the teacher on (date). The Git history shows each contribution.
