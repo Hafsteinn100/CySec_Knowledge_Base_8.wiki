@@ -67,9 +67,9 @@ They run from left to right with stdout of left one becoming the stdin of the co
 `ls -l | sort -nk5 | tail -n3`
 
 ## Redirection and text tools
-- `2>/dev/null` hide errors · `| tee log.txt` save and show · `>` overwrite · `>>` append
-- `cut -d, -f1` columns (CSV) · `awk '{print $2}'` columns (messy spaces) · `sort | uniq -c` count (sort first) · `sed -E 's/a/b/g'` replace · `jq -r '.items[].name'` JSON
-- `grep -E` extended regex · `grep -F` plain text, no regex
+- `2>/dev/null` hide errors, `| tee log.txt` save and show · `>` overwrite, `>>` append
+- `cut -d, -f1` columns (CSV), `awk '{print $2}'` columns (messy spaces), `sort | uniq -c` count (sort first), `sed -E 's/a/b/g'` replace, `jq -r '.items[].name'` JSON
+- `grep -E` extended regex, `grep -F` plain text, no regex
 
 ## Shell rules
 - "double quotes" expand `$var`; 'single quotes' keep it literal
@@ -85,10 +85,10 @@ They run from left to right with stdout of left one becoming the stdin of the co
 | File named `-rf` + `rm *` | `rm -- *` or `rm ./*` |
 
 ## Connections
-Permissions → [L04](L04-Operating-System-Security) · `nmap`/`ss` → [L07](L07-Network-Security) · least privilege → [L11](L11-Principles-of-Defense)
+Permissions: [L04](L04-Operating-System-Security), `nmap`/`ss`: [L07](L07-Network-Security), least privilege: [L11](L11-Principles-of-Defense)
 
 ## Question (Further Studies)
 **Why is `sudo` safer than logging in as root?** You're only root for one command, and each command is logged under your own name (audit trail).
 
 ## Sources
-L03 slides, Stephan Schiffel, RU 2026 · [GNU Bash manual](https://www.gnu.org/software/bash/manual/) · [grep man page](https://man7.org/linux/man-pages/man1/grep.1.html)
+L03 slides, Stephan Schiffel, RU 2026, [GNU Bash manual](https://www.gnu.org/software/bash/manual/), [grep man page](https://man7.org/linux/man-pages/man1/grep.1.html)
