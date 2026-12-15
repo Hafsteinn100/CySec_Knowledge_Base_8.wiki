@@ -1,23 +1,17 @@
-# L09 — AI Security
+# L13 — So AI will save us? (guest: Jacky Mallett)
 
-## Basics
-- Normal software is deterministic, AI is probabilistic
-- Instructions and data share one context window (in-band) → prompt injection = "SQL injection without the fix"
-- Agent = model in a loop with tools, run by a harness
-
-## Attacks
-- Prompt injection · jailbreaking (roleplay, encoding, translating, splitting) · indirect injection (hidden text → confused deputy) · model inversion · data poisoning
-- Using AI: polymorphic malware, phishing, deepfakes, finding zero-days
-- Development: `eval()` on LLM output · hallucination squatting (fake package names)
-
-## Defence
-Treat output as untrusted · guardrails and sandwich defence (not a fix) · human approves irreversible actions · least privilege, sandbox, logging · no secrets in the system prompt. **Real controls belong in the harness.**
+- AI is many techniques, not one; trained on the web, books, GitHub, user chats and paid experts
+- Who checks wrong training answers, and who keeps them updated?
+- Agent levels: L1 chatbot · L2 tool user · L3 task solver · L4 autonomous · L5 self-improving
+- Tokens: a crude measure of load, for billing and detecting loops
+- **ARTEX:** open-source pentest agent, removed Oct 2026 after abuse; clones may be backdoored
+- Natural language is a user interface, not intelligence
 
 ## Connections
-SQL injection → [L08](L08-Web-Security) · agents → [L13](L13-AI-Agents) · phishing → [L14](L14-Phishing)
+Agents and harness → [L09](L09-AI-Security) · AI phishing → [L14](L14-Phishing)
 
 ## Question
-**Why can't a system prompt be a security boundary?** It's in the same channel as the attacker's text, not an access control enforced outside the model.
+**Why is a backdoored fork of a security tool dangerous?** It's run with high privileges against sensitive systems, so the backdoor gets that access.
 
 ## Sources
-L09 slides, Stephan Schiffel, RU 2026 · [OWASP Top 10 for LLMs](https://genai.owasp.org/llm-top-10/)/)
+L13 slides, Jacky Mallett, RU 2026
