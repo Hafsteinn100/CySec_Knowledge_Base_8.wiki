@@ -1,17 +1,25 @@
-# L13 — So AI will save us? (guest: Jacky Mallett)
+# L11 — Principles of Defense
 
-- AI is many techniques, not one; trained on the web, books, GitHub, user chats and paid experts
-- Who checks wrong training answers, and who keeps them updated?
-- Agent levels: L1 chatbot · L2 tool user · L3 task solver · L4 autonomous · L5 self-improving
-- Tokens: a crude measure of load, for billing and detecting loops
-- **ARTEX:** open-source pentest agent, removed Oct 2026 after abuse; clones may be backdoored
-- Natural language is a user interface, not intelligence
+## Basics
+- Attacker needs one path · Risk = likelihood × impact · handle it: mitigate, avoid, accept, transfer
+- Security that's too hard gets bypassed
+
+## Design principles
+Least privilege · fail-safe defaults · economy of mechanism · complete mediation · open design · least common mechanism · psychological acceptability
+
+## Defence in depth
+Layers: physical, technical, administrative · controls: preventive, detective, corrective · patching: owner, inventory, exposed first, test
+
+## Frameworks, law, incidents
+- ISO 27000, NIST CSF, CIS, OWASP · GDPR, NIS2, CRA, DORA · Iceland articles 228 (access) and 257 (damage)
+- Assume breach, keep evidence, ship logs to another host · **RPO** = data we can lose, **RTO** = time we can be down · 3-2-1 backups
+- Stay in scope · coordinated disclosure, 90 days · **Zero Trust:** never trust, always verify
 
 ## Connections
-Agents and harness → [L09](L09-AI-Security) · AI phishing → [L14](L14-Phishing)
+CIA → [L01](L01-Introduction) · sudo/SUID → [L04](L04-Operating-System-Security) · STRIDE → [L12](L12-Threat-Modelling)
 
-## Question
-**Why is a backdoored fork of a security tool dangerous?** It's run with high privileges against sensitive systems, so the backdoor gets that access.
+## Question (Further Studies)
+**How does BeyondCorp trust a device, and what's its weak point?** Device inventory and certificates plus user identity, checked at an access proxy on every request; the proxy is a single point of failure. See [Further Research](Further-Research).
 
 ## Sources
-L13 slides, Jacky Mallett, RU 2026
+L11 slides, Stephan Schiffel, RU 2026 · [Saltzer & Schroeder](https://www.cs.virginia.edu/~evans/cs551/saltzer/) · [NIST CSF](https://www.nist.gov/cyberframework)
