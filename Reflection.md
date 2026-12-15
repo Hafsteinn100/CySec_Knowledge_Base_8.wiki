@@ -4,6 +4,7 @@
 | Full name | Student ID |
 |Nökkvi Viðar Viðarsson |2603062860|
 |Ívar Orri Tómasson |0909062750|
+|Atli Þór Hilmarsson |1903062160|
 
 ## Structure of the wiki
 - **Home**: The entry point: what the knowledge base is and links to each section.
